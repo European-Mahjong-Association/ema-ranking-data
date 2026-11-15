@@ -1,0 +1,280 @@
+{
+  "Name": "TNT Paris 2026",
+  "Country": "fr",
+  "Ruleset": "RCR",
+  "Url": null,
+  "Place": "Paris",
+  "Date": "2026-10-31",
+  "ToDate": "2026-11-01",
+  "DateDescription": null,
+  "NrDays": 2,
+  "NrPlayers": 52,
+  "NrCountries": 8,
+  "MersWeight": 3.0,
+  "Results": [
+    {
+      "Placement": 1,
+      "EmaNumber": "04530005",
+      "Result": 159300
+    },
+    {
+      "Placement": 2,
+      "EmaNumber": "16000065",
+      "Result": 138300
+    },
+    {
+      "Placement": 3,
+      "EmaNumber": "04690004",
+      "Result": 131800
+    },
+    {
+      "Placement": 4,
+      "EmaNumber": "04530002",
+      "Result": 118800
+    },
+    {
+      "Placement": 5,
+      "EmaNumber": "04690009",
+      "Result": 110900
+    },
+    {
+      "Placement": 6,
+      "EmaNumber": "12990014",
+      "Result": 86800
+    },
+    {
+      "Placement": 7,
+      "EmaNumber": "04690001",
+      "Result": 77100
+    },
+    {
+      "Placement": 8,
+      "EmaNumber": "04240014",
+      "Result": 75800
+    },
+    {
+      "Placement": 9,
+      "EmaNumber": "04670004",
+      "Result": 67400
+    },
+    {
+      "Placement": 10,
+      "EmaNumber": "04160181",
+      "Result": 63900
+    },
+    {
+      "Placement": 11,
+      "EmaNumber": "04310094",
+      "Result": 63800
+    },
+    {
+      "Placement": 12,
+      "EmaNumber": "04210032",
+      "Result": 60900
+    },
+    {
+      "Placement": 13,
+      "EmaNumber": "04690010",
+      "Result": 60700
+    },
+    {
+      "Placement": 14,
+      "EmaNumber": "04160082",
+      "Result": 57900
+    },
+    {
+      "Placement": 15,
+      "EmaNumber": "04560004",
+      "Result": 55200
+    },
+    {
+      "Placement": 16,
+      "EmaNumber": "04160103",
+      "Result": 49300
+    },
+    {
+      "Placement": 17,
+      "EmaNumber": "19000071",
+      "Result": 36600
+    },
+    {
+      "Placement": 18,
+      "EmaNumber": "04160110",
+      "Result": 29900
+    },
+    {
+      "Placement": 19,
+      "EmaNumber": "10990043",
+      "Result": 17600
+    },
+    {
+      "Placement": 20,
+      "EmaNumber": "04090078",
+      "Result": 17500
+    },
+    {
+      "Placement": 21,
+      "EmaNumber": "04160071",
+      "Result": 9800
+    },
+    {
+      "Placement": 22,
+      "EmaNumber": "10990082",
+      "Result": 7100
+    },
+    {
+      "Placement": 23,
+      "EmaNumber": "04160185",
+      "Result": 1600
+    },
+    {
+      "Placement": 24,
+      "EmaNumber": "04310107",
+      "Result": 600
+    },
+    {
+      "Placement": 25,
+      "EmaNumber": "04160090",
+      "Result": -100
+    },
+    {
+      "Placement": 26,
+      "EmaNumber": "04160092",
+      "Result": -5800
+    },
+    {
+      "Placement": 27,
+      "EmaNumber": "04160183",
+      "Result": -7000
+    },
+    {
+      "Placement": 28,
+      "EmaNumber": "10990074",
+      "Result": -10900
+    },
+    {
+      "Placement": 29,
+      "EmaNumber": "04160129",
+      "Result": -11800
+    },
+    {
+      "Placement": 30,
+      "EmaNumber": "04690003",
+      "Result": -20800
+    },
+    {
+      "Placement": 31,
+      "EmaNumber": "04580038",
+      "Result": -21500
+    },
+    {
+      "Placement": 32,
+      "EmaNumber": "21000068",
+      "Result": -22000
+    },
+    {
+      "Placement": 33,
+      "EmaNumber": "04690002",
+      "Result": -22500
+    },
+    {
+      "Placement": 34,
+      "EmaNumber": "04690006",
+      "Result": -26100
+    },
+    {
+      "Placement": 35,
+      "EmaNumber": "04690008",
+      "Result": -26900
+    },
+    {
+      "Placement": 36,
+      "EmaNumber": "04090055",
+      "Result": -34300
+    },
+    {
+      "Placement": 37,
+      "EmaNumber": "04690007",
+      "Result": -35300
+    },
+    {
+      "Placement": 38,
+      "EmaNumber": "10990103",
+      "Result": -38100
+    },
+    {
+      "Placement": 39,
+      "EmaNumber": "04160108",
+      "Result": -44900
+    },
+    {
+      "Placement": 40,
+      "EmaNumber": "04990106",
+      "Result": -53800
+    },
+    {
+      "Placement": 41,
+      "EmaNumber": "04160151",
+      "Result": -58200
+    },
+    {
+      "Placement": 42,
+      "Player": {
+        "FirstName": "Sandy",
+        "LastName": "Wu",
+        "RepresentingNationality": "au"
+      },
+      "Result": -58300
+    },
+    {
+      "Placement": 43,
+      "EmaNumber": "04090098",
+      "Result": -61800
+    },
+    {
+      "Placement": 44,
+      "EmaNumber": "04990118",
+      "Result": -71500
+    },
+    {
+      "Placement": 45,
+      "EmaNumber": "04230050",
+      "Result": -74400
+    },
+    {
+      "Placement": 46,
+      "EmaNumber": "24000005",
+      "Result": -89200
+    },
+    {
+      "Placement": 47,
+      "EmaNumber": "04040214",
+      "Result": -93800
+    },
+    {
+      "Placement": 48,
+      "EmaNumber": "04670012",
+      "Result": -111500
+    },
+    {
+      "Placement": 49,
+      "EmaNumber": "04160165",
+      "Result": -113500
+    },
+    {
+      "Placement": 50,
+      "EmaNumber": "04510004",
+      "Result": -119500
+    },
+    {
+      "Placement": 51,
+      "EmaNumber": "04320014",
+      "Result": -146600
+    },
+    {
+      "Placement": 52,
+      "EmaNumber": "04160134",
+      "Result": -183500
+    }
+  ]
+}

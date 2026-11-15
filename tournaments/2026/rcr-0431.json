@@ -1,0 +1,384 @@
+{
+  "Name": "White Rose Riichi 2026",
+  "Country": "gb",
+  "Ruleset": "RCR",
+  "Url": null,
+  "Place": "Leeds",
+  "Date": "2026-10-24",
+  "ToDate": "2026-10-25",
+  "DateDescription": null,
+  "NrDays": 2,
+  "NrPlayers": 72,
+  "NrCountries": 8,
+  "MersWeight": 3.0,
+  "Results": [
+    {
+      "Placement": 1,
+      "EmaNumber": "11000154",
+      "Result": 173500
+    },
+    {
+      "Placement": 2,
+      "EmaNumber": "11990016",
+      "Result": 165300
+    },
+    {
+      "Placement": 3,
+      "EmaNumber": "11000112",
+      "Result": 145700
+    },
+    {
+      "Placement": 4,
+      "EmaNumber": "11990105",
+      "Result": 142500
+    },
+    {
+      "Placement": 5,
+      "EmaNumber": "11000115",
+      "Result": 133600
+    },
+    {
+      "Placement": 6,
+      "EmaNumber": "11000155",
+      "Result": 123200
+    },
+    {
+      "Placement": 7,
+      "EmaNumber": "11000003",
+      "Result": 115100
+    },
+    {
+      "Placement": 8,
+      "EmaNumber": "11000090",
+      "Result": 110200
+    },
+    {
+      "Placement": 9,
+      "EmaNumber": "11000156",
+      "Result": 109800
+    },
+    {
+      "Placement": 10,
+      "EmaNumber": "26000032",
+      "Result": 103000
+    },
+    {
+      "Placement": 11,
+      "EmaNumber": "04230050",
+      "Result": 101900
+    },
+    {
+      "Placement": 12,
+      "EmaNumber": "11000104",
+      "Result": 100700
+    },
+    {
+      "Placement": 13,
+      "EmaNumber": "11000101",
+      "Result": 84700
+    },
+    {
+      "Placement": 14,
+      "EmaNumber": "11990141",
+      "Result": 80500
+    },
+    {
+      "Placement": 15,
+      "EmaNumber": "11000039",
+      "Result": 67400
+    },
+    {
+      "Placement": 16,
+      "EmaNumber": "11000157",
+      "Result": 66400
+    },
+    {
+      "Placement": 17,
+      "EmaNumber": "14990135",
+      "Result": 65200
+    },
+    {
+      "Placement": 18,
+      "EmaNumber": "11000158",
+      "Result": 62100
+    },
+    {
+      "Placement": 19,
+      "EmaNumber": "11000159",
+      "Result": 61500
+    },
+    {
+      "Placement": 20,
+      "EmaNumber": "05000042",
+      "Result": 51100
+    },
+    {
+      "Placement": 21,
+      "Player": {
+        "FirstName": "David",
+        "LastName": "Iu",
+        "RepresentingNationality": "us"
+      },
+      "Result": 50000
+    },
+    {
+      "Placement": 22,
+      "EmaNumber": "11000160",
+      "Result": 46500
+    },
+    {
+      "Placement": 23,
+      "EmaNumber": "11990133",
+      "Result": 45200
+    },
+    {
+      "Placement": 24,
+      "EmaNumber": "05000008",
+      "Result": 38500
+    },
+    {
+      "Placement": 25,
+      "EmaNumber": "11000023",
+      "Result": 32200
+    },
+    {
+      "Placement": 26,
+      "EmaNumber": "11990057",
+      "Result": 30000
+    },
+    {
+      "Placement": 27,
+      "EmaNumber": "11000050",
+      "Result": 29200
+    },
+    {
+      "Placement": 28,
+      "EmaNumber": "11000035",
+      "Result": 28700
+    },
+    {
+      "Placement": 29,
+      "EmaNumber": "11000129",
+      "Result": 23700
+    },
+    {
+      "Placement": 30,
+      "EmaNumber": "11000044",
+      "Result": 23500
+    },
+    {
+      "Placement": 31,
+      "EmaNumber": "11000061",
+      "Result": 21000
+    },
+    {
+      "Placement": 32,
+      "EmaNumber": "11000128",
+      "Result": 14100
+    },
+    {
+      "Placement": 33,
+      "EmaNumber": "11990113",
+      "Result": 13900
+    },
+    {
+      "Placement": 34,
+      "EmaNumber": "11000030",
+      "Result": 10700
+    },
+    {
+      "Placement": 35,
+      "EmaNumber": "11000161",
+      "Result": 6300
+    },
+    {
+      "Placement": 36,
+      "EmaNumber": "11990010",
+      "Result": 2200
+    },
+    {
+      "Placement": 37,
+      "EmaNumber": "11000117",
+      "Result": 1500
+    },
+    {
+      "Placement": 38,
+      "Player": {
+        "FirstName": "Wai Hong",
+        "LastName": "Chu",
+        "RepresentingNationality": "hk"
+      },
+      "Result": 1500
+    },
+    {
+      "Placement": 39,
+      "EmaNumber": "11000141",
+      "Result": 1400
+    },
+    {
+      "Placement": 40,
+      "EmaNumber": "11000146",
+      "Result": -1600
+    },
+    {
+      "Placement": 41,
+      "EmaNumber": "10990072",
+      "Result": -2100
+    },
+    {
+      "Placement": 42,
+      "EmaNumber": "11000162",
+      "Result": -6100
+    },
+    {
+      "Placement": 43,
+      "EmaNumber": "11990011",
+      "Result": -15900
+    },
+    {
+      "Placement": 44,
+      "EmaNumber": "11000163",
+      "Result": -18400
+    },
+    {
+      "Placement": 45,
+      "EmaNumber": "11000164",
+      "Result": -26200
+    },
+    {
+      "Placement": 46,
+      "EmaNumber": "11000165",
+      "Result": -28200
+    },
+    {
+      "Placement": 47,
+      "EmaNumber": "11000166",
+      "Result": -29000
+    },
+    {
+      "Placement": 48,
+      "EmaNumber": "11000167",
+      "Result": -37900
+    },
+    {
+      "Placement": 49,
+      "EmaNumber": "11000085",
+      "Result": -46700
+    },
+    {
+      "Placement": 50,
+      "EmaNumber": "11990085",
+      "Result": -46800
+    },
+    {
+      "Placement": 51,
+      "EmaNumber": "11000008",
+      "Result": -49300
+    },
+    {
+      "Placement": 52,
+      "EmaNumber": "11990123",
+      "Result": -51400
+    },
+    {
+      "Placement": 53,
+      "EmaNumber": "11000091",
+      "Result": -54700
+    },
+    {
+      "Placement": 54,
+      "EmaNumber": "11000086",
+      "Result": -55300
+    },
+    {
+      "Placement": 55,
+      "EmaNumber": "11000168",
+      "Result": -57200
+    },
+    {
+      "Placement": 56,
+      "EmaNumber": "11000139",
+      "Result": -64300
+    },
+    {
+      "Placement": 57,
+      "EmaNumber": "11000096",
+      "Result": -72500
+    },
+    {
+      "Placement": 58,
+      "EmaNumber": "11000169",
+      "Result": -73600
+    },
+    {
+      "Placement": 59,
+      "EmaNumber": "11000032",
+      "Result": -73700
+    },
+    {
+      "Placement": 60,
+      "EmaNumber": "11000170",
+      "Result": -95900
+    },
+    {
+      "Placement": 61,
+      "EmaNumber": "11990005",
+      "Result": -99600
+    },
+    {
+      "Placement": 62,
+      "EmaNumber": "11000118",
+      "Result": -103200
+    },
+    {
+      "Placement": 63,
+      "EmaNumber": "11000171",
+      "Result": -104400
+    },
+    {
+      "Placement": 64,
+      "EmaNumber": "11000172",
+      "Result": -111200
+    },
+    {
+      "Placement": 65,
+      "EmaNumber": "11000173",
+      "Result": -123600
+    },
+    {
+      "Placement": 66,
+      "EmaNumber": "11000174",
+      "Result": -138500
+    },
+    {
+      "Placement": 67,
+      "EmaNumber": "11000175",
+      "Result": -146400
+    },
+    {
+      "Placement": 68,
+      "EmaNumber": "11000028",
+      "Result": -161800
+    },
+    {
+      "Placement": 69,
+      "EmaNumber": "11000027",
+      "Result": -162000
+    },
+    {
+      "Placement": 70,
+      "EmaNumber": "11000176",
+      "Result": -172100
+    },
+    {
+      "Placement": 71,
+      "EmaNumber": "11000098",
+      "Result": -181400
+    },
+    {
+      "Placement": 72,
+      "EmaNumber": "11000177",
+      "Result": -230500
+    }
+  ]
+}

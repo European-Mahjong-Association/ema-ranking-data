@@ -1,0 +1,316 @@
+{
+  "Name": "Under the Sea 2026",
+  "Country": "fi",
+  "Ruleset": "RCR",
+  "Url": null,
+  "Place": "Turku",
+  "Date": "2026-10-24",
+  "ToDate": "2026-10-25",
+  "DateDescription": null,
+  "Observer": [
+    {
+      "FirstName": "Szymon",
+      "LastName": "Nowicz"
+    }
+  ],
+  "NrDays": 2,
+  "NrPlayers": 58,
+  "NrCountries": 8,
+  "MersWeight": 3.0,
+  "Results": [
+    {
+      "Placement": 1,
+      "EmaNumber": "14990148",
+      "Result": 200300
+    },
+    {
+      "Placement": 2,
+      "EmaNumber": "09990273",
+      "Result": 118200
+    },
+    {
+      "Placement": 3,
+      "EmaNumber": "14990096",
+      "Result": 101000
+    },
+    {
+      "Placement": 4,
+      "EmaNumber": "14990122",
+      "Result": 99100
+    },
+    {
+      "Placement": 5,
+      "EmaNumber": "14990194",
+      "Result": 92600
+    },
+    {
+      "Placement": 6,
+      "EmaNumber": "14990174",
+      "Result": 86500
+    },
+    {
+      "Placement": 7,
+      "EmaNumber": "14990050",
+      "Result": 81600
+    },
+    {
+      "Placement": 8,
+      "EmaNumber": "14990201",
+      "Result": 78800
+    },
+    {
+      "Placement": 9,
+      "EmaNumber": "14990162",
+      "Result": 77300
+    },
+    {
+      "Placement": 10,
+      "EmaNumber": "14990057",
+      "Result": 73400
+    },
+    {
+      "Placement": 11,
+      "EmaNumber": "09990262",
+      "Result": 60600
+    },
+    {
+      "Placement": 12,
+      "EmaNumber": "14990024",
+      "Result": 59300
+    },
+    {
+      "Placement": 13,
+      "EmaNumber": "14990156",
+      "Result": 55100
+    },
+    {
+      "Placement": 14,
+      "EmaNumber": "14990133",
+      "Result": 54700
+    },
+    {
+      "Placement": 15,
+      "EmaNumber": "14990168",
+      "Result": 54700
+    },
+    {
+      "Placement": 16,
+      "EmaNumber": "14990120",
+      "Result": 43700
+    },
+    {
+      "Placement": 17,
+      "EmaNumber": "14990202",
+      "Result": 40600
+    },
+    {
+      "Placement": 18,
+      "EmaNumber": "14990146",
+      "Result": 35200
+    },
+    {
+      "Placement": 19,
+      "EmaNumber": "14990158",
+      "Result": 31600
+    },
+    {
+      "Placement": 20,
+      "EmaNumber": "14990043",
+      "Result": 22500
+    },
+    {
+      "Placement": 21,
+      "EmaNumber": "14990054",
+      "Result": 13600
+    },
+    {
+      "Placement": 22,
+      "EmaNumber": "14990166",
+      "Result": 10400
+    },
+    {
+      "Placement": 23,
+      "EmaNumber": "14990203",
+      "Result": 10400
+    },
+    {
+      "Placement": 24,
+      "EmaNumber": "14990204",
+      "Result": 9600
+    },
+    {
+      "Placement": 25,
+      "EmaNumber": "09990190",
+      "Result": 9000
+    },
+    {
+      "Placement": 26,
+      "EmaNumber": "14990079",
+      "Result": 9000
+    },
+    {
+      "Placement": 27,
+      "EmaNumber": "19000140",
+      "Result": 6900
+    },
+    {
+      "Placement": 28,
+      "EmaNumber": "14990175",
+      "Result": 5800
+    },
+    {
+      "Placement": 29,
+      "EmaNumber": "14990115",
+      "Result": 5100
+    },
+    {
+      "Placement": 30,
+      "EmaNumber": "14990047",
+      "Result": 700
+    },
+    {
+      "Placement": 31,
+      "EmaNumber": "26000025",
+      "Result": -400
+    },
+    {
+      "Placement": 32,
+      "EmaNumber": "14990196",
+      "Result": -7700
+    },
+    {
+      "Placement": 33,
+      "EmaNumber": "09990047",
+      "Result": -14400
+    },
+    {
+      "Placement": 34,
+      "EmaNumber": "14990020",
+      "Result": -14700
+    },
+    {
+      "Placement": 35,
+      "EmaNumber": "09990220",
+      "Result": -23800
+    },
+    {
+      "Placement": 36,
+      "EmaNumber": "09990266",
+      "Result": -29000
+    },
+    {
+      "Placement": 37,
+      "EmaNumber": "14990205",
+      "Result": -35300
+    },
+    {
+      "Placement": 38,
+      "EmaNumber": "14990182",
+      "Result": -39300
+    },
+    {
+      "Placement": 39,
+      "EmaNumber": "14990206",
+      "Result": -43000
+    },
+    {
+      "Placement": 40,
+      "EmaNumber": "27000003",
+      "Result": -44000
+    },
+    {
+      "Placement": 41,
+      "EmaNumber": "14990112",
+      "Result": -54500
+    },
+    {
+      "Placement": 42,
+      "EmaNumber": "14990180",
+      "Result": -64400
+    },
+    {
+      "Placement": 43,
+      "EmaNumber": "14990176",
+      "Result": -67500
+    },
+    {
+      "Placement": 44,
+      "EmaNumber": "14990207",
+      "Result": -69100
+    },
+    {
+      "Placement": 45,
+      "EmaNumber": "26000016",
+      "Result": -71800
+    },
+    {
+      "Placement": 46,
+      "EmaNumber": "14990181",
+      "Result": -75200
+    },
+    {
+      "Placement": 47,
+      "EmaNumber": "14990199",
+      "Result": -75300
+    },
+    {
+      "Placement": 48,
+      "EmaNumber": "14990161",
+      "Result": -77000
+    },
+    {
+      "Placement": 49,
+      "EmaNumber": "04160183",
+      "Result": -77100
+    },
+    {
+      "Placement": 50,
+      "EmaNumber": "09990183",
+      "Result": -79900
+    },
+    {
+      "Placement": 51,
+      "EmaNumber": "14990104",
+      "Result": -82600
+    },
+    {
+      "Placement": 52,
+      "EmaNumber": "27000001",
+      "Result": -88100
+    },
+    {
+      "Placement": 53,
+      "EmaNumber": "14990208",
+      "Result": -103200
+    },
+    {
+      "Placement": 54,
+      "EmaNumber": "14990183",
+      "Result": -104000
+    },
+    {
+      "Placement": 55,
+      "EmaNumber": "14990179",
+      "Result": -115400
+    },
+    {
+      "Placement": 56,
+      "Player": {
+        "FirstName": "András",
+        "LastName": "Ágoston",
+        "RepresentingNationality": "hu"
+      },
+      "Result": -212600
+    },
+    {
+      "Placement": 57,
+      "EmaNumber": "11000132",
+      "Result": -300000
+    },
+    {
+      "Placement": 58,
+      "EmaNumber": "09990234",
+      "Result": -300000
+    }
+  ]
+}

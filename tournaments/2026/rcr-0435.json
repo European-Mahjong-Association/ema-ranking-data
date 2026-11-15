@@ -1,0 +1,122 @@
+{
+  "Name": "Pumpkin Tiles Armenia 2026",
+  "Country": "ar",
+  "Ruleset": "RCR",
+  "Url": null,
+  "Place": "Yerevan",
+  "Date": "2026-10-31",
+  "ToDate": "2026-10-31",
+  "DateDescription": null,
+  "Observer": [
+    {
+      "FirstName": "Gulnara",
+      "LastName": "Sharafutdinova"
+    }
+  ],
+  "NrDays": 1,
+  "NrPlayers": 20,
+  "NrCountries": 3,
+  "MersWeight": 1.0,
+  "Results": [
+    {
+      "Placement": 1,
+      "EmaNumber": "30000007",
+      "Result": 138400
+    },
+    {
+      "Placement": 2,
+      "EmaNumber": "30000001",
+      "Result": 52600
+    },
+    {
+      "Placement": 3,
+      "EmaNumber": "29000002",
+      "Result": 50300
+    },
+    {
+      "Placement": 4,
+      "EmaNumber": "31000005",
+      "Result": 39400
+    },
+    {
+      "Placement": 5,
+      "EmaNumber": "30000018",
+      "Result": 14200
+    },
+    {
+      "Placement": 6,
+      "EmaNumber": "30000006",
+      "Result": 14000
+    },
+    {
+      "Placement": 7,
+      "EmaNumber": "31000002",
+      "Result": 10900
+    },
+    {
+      "Placement": 8,
+      "EmaNumber": "31000010",
+      "Result": 9800
+    },
+    {
+      "Placement": 9,
+      "EmaNumber": "31000012",
+      "Result": 9400
+    },
+    {
+      "Placement": 10,
+      "EmaNumber": "31000001",
+      "Result": 1200
+    },
+    {
+      "Placement": 11,
+      "EmaNumber": "30000020",
+      "Result": 1000
+    },
+    {
+      "Placement": 12,
+      "EmaNumber": "30000005",
+      "Result": -3700
+    },
+    {
+      "Placement": 13,
+      "EmaNumber": "29000001",
+      "Result": -13700
+    },
+    {
+      "Placement": 14,
+      "EmaNumber": "30000002",
+      "Result": -16100
+    },
+    {
+      "Placement": 15,
+      "EmaNumber": "30000017",
+      "Result": -20500
+    },
+    {
+      "Placement": 16,
+      "EmaNumber": "30000003",
+      "Result": -34300
+    },
+    {
+      "Placement": 17,
+      "EmaNumber": "30000010",
+      "Result": -46600
+    },
+    {
+      "Placement": 18,
+      "EmaNumber": "30000011",
+      "Result": -54500
+    },
+    {
+      "Placement": 19,
+      "EmaNumber": "30000019",
+      "Result": -56000
+    },
+    {
+      "Placement": 20,
+      "EmaNumber": "30000013",
+      "Result": -115800
+    }
+  ]
+}

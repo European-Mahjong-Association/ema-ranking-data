@@ -1,0 +1,96 @@
+{
+  "Name": "Pumpkin Tiles Georgia 2026",
+  "Country": "ge",
+  "Ruleset": "RCR",
+  "Url": null,
+  "Place": "Tbilisi",
+  "Date": "2026-10-24",
+  "ToDate": "2026-10-24",
+  "DateDescription": null,
+  "NrDays": 1,
+  "NrPlayers": 16,
+  "NrCountries": 4,
+  "MersWeight": 1.0,
+  "Results": [
+    {
+      "Placement": 1,
+      "EmaNumber": "29000002",
+      "Result": 84100
+    },
+    {
+      "Placement": 2,
+      "EmaNumber": "30000018",
+      "Result": 64800
+    },
+    {
+      "Placement": 3,
+      "EmaNumber": "30000002",
+      "Result": 56900
+    },
+    {
+      "Placement": 4,
+      "EmaNumber": "31000003",
+      "Result": 50600
+    },
+    {
+      "Placement": 5,
+      "EmaNumber": "31000004",
+      "Result": 46300
+    },
+    {
+      "Placement": 6,
+      "EmaNumber": "31000005",
+      "Result": 43500
+    },
+    {
+      "Placement": 7,
+      "EmaNumber": "31000006",
+      "Result": -600
+    },
+    {
+      "Placement": 8,
+      "EmaNumber": "31000007",
+      "Result": -9100
+    },
+    {
+      "Placement": 9,
+      "EmaNumber": "31000008",
+      "Result": -13200
+    },
+    {
+      "Placement": 10,
+      "EmaNumber": "20000008",
+      "Result": -20500
+    },
+    {
+      "Placement": 11,
+      "EmaNumber": "29000001",
+      "Result": -22600
+    },
+    {
+      "Placement": 12,
+      "EmaNumber": "30000001",
+      "Result": -24500
+    },
+    {
+      "Placement": 13,
+      "EmaNumber": "31000009",
+      "Result": -34500
+    },
+    {
+      "Placement": 14,
+      "EmaNumber": "31000001",
+      "Result": -75600
+    },
+    {
+      "Placement": 15,
+      "EmaNumber": "31000010",
+      "Result": -81000
+    },
+    {
+      "Placement": 16,
+      "EmaNumber": "31000011",
+      "Result": -84600
+    }
+  ]
+}
