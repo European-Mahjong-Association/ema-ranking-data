@@ -1,0 +1,330 @@
+{
+  "Name": "Manganneken Pis 2026",
+  "Country": "be",
+  "Ruleset": "RCR",
+  "Url": null,
+  "Place": "Brussels",
+  "Date": "2026-10-31",
+  "ToDate": "2026-11-01",
+  "DateDescription": null,
+  "Observer": [
+    {
+      "FirstName": "Joe-Calberson",
+      "LastName": "Huynh"
+    }
+  ],
+  "NrDays": 2,
+  "NrPlayers": 60,
+  "NrCountries": 11,
+  "MersWeight": 3.5,
+  "Results": [
+    {
+      "Placement": 1,
+      "EmaNumber": "11990044",
+      "Result": 222900
+    },
+    {
+      "Placement": 2,
+      "EmaNumber": "07000207",
+      "Result": 157500
+    },
+    {
+      "Placement": 3,
+      "EmaNumber": "16000035",
+      "Result": 152500
+    },
+    {
+      "Placement": 4,
+      "EmaNumber": "19000102",
+      "Result": 133100
+    },
+    {
+      "Placement": 5,
+      "EmaNumber": "05000060",
+      "Result": 131000
+    },
+    {
+      "Placement": 6,
+      "EmaNumber": "08011151",
+      "Result": 129300
+    },
+    {
+      "Placement": 7,
+      "EmaNumber": "02000045",
+      "Result": 118100
+    },
+    {
+      "Placement": 8,
+      "EmaNumber": "05000050",
+      "Result": 92500
+    },
+    {
+      "Placement": 9,
+      "EmaNumber": "02010086",
+      "Result": 91700
+    },
+    {
+      "Placement": 10,
+      "EmaNumber": "02000013",
+      "Result": 90900
+    },
+    {
+      "Placement": 11,
+      "EmaNumber": "02010089",
+      "Result": 86200
+    },
+    {
+      "Placement": 12,
+      "EmaNumber": "02000021",
+      "Result": 80000
+    },
+    {
+      "Placement": 13,
+      "EmaNumber": "02010043",
+      "Result": 76400
+    },
+    {
+      "Placement": 14,
+      "EmaNumber": "19000003",
+      "Result": 73600
+    },
+    {
+      "Placement": 15,
+      "EmaNumber": "01000148",
+      "Result": 58200
+    },
+    {
+      "Placement": 16,
+      "EmaNumber": "02000009",
+      "Result": 57900
+    },
+    {
+      "Placement": 17,
+      "EmaNumber": "02010085",
+      "Result": 46600
+    },
+    {
+      "Placement": 18,
+      "EmaNumber": "04040048",
+      "Result": 41700
+    },
+    {
+      "Placement": 19,
+      "EmaNumber": "04630001",
+      "Result": 41300
+    },
+    {
+      "Placement": 20,
+      "EmaNumber": "02000044",
+      "Result": 37600
+    },
+    {
+      "Placement": 21,
+      "EmaNumber": "02010074",
+      "Result": 31000
+    },
+    {
+      "Placement": 22,
+      "EmaNumber": "02010036",
+      "Result": 19800
+    },
+    {
+      "Placement": 23,
+      "EmaNumber": "02010082",
+      "Result": 19000
+    },
+    {
+      "Placement": 24,
+      "EmaNumber": "16000040",
+      "Result": 17400
+    },
+    {
+      "Placement": 25,
+      "EmaNumber": "02000016",
+      "Result": 15900
+    },
+    {
+      "Placement": 26,
+      "EmaNumber": "02000007",
+      "Result": 8000
+    },
+    {
+      "Placement": 27,
+      "EmaNumber": "08010752",
+      "Result": 1200
+    },
+    {
+      "Placement": 28,
+      "EmaNumber": "02010052",
+      "Result": -3700
+    },
+    {
+      "Placement": 29,
+      "EmaNumber": "11000128",
+      "Result": -4100
+    },
+    {
+      "Placement": 30,
+      "EmaNumber": "01000162",
+      "Result": -7900
+    },
+    {
+      "Placement": 31,
+      "EmaNumber": "02000049",
+      "Result": -11200
+    },
+    {
+      "Placement": 32,
+      "EmaNumber": "02010033",
+      "Result": -11400
+    },
+    {
+      "Placement": 33,
+      "EmaNumber": "02000043",
+      "Result": -16400
+    },
+    {
+      "Placement": 34,
+      "EmaNumber": "05000043",
+      "Result": -17500
+    },
+    {
+      "Placement": 35,
+      "EmaNumber": "02010038",
+      "Result": -19000
+    },
+    {
+      "Placement": 36,
+      "EmaNumber": "02000005",
+      "Result": -23500
+    },
+    {
+      "Placement": 37,
+      "EmaNumber": "05000018",
+      "Result": -25100
+    },
+    {
+      "Placement": 38,
+      "EmaNumber": "14990194",
+      "Result": -26700
+    },
+    {
+      "Placement": 39,
+      "EmaNumber": "02000010",
+      "Result": -32100
+    },
+    {
+      "Placement": 40,
+      "EmaNumber": "02000046",
+      "Result": -33100
+    },
+    {
+      "Placement": 41,
+      "EmaNumber": "02000050",
+      "Result": -34700
+    },
+    {
+      "Placement": 42,
+      "EmaNumber": "02010039",
+      "Result": -41900
+    },
+    {
+      "Placement": 43,
+      "EmaNumber": "05000062",
+      "Result": -47200
+    },
+    {
+      "Placement": 44,
+      "EmaNumber": "04160081",
+      "Result": -56200
+    },
+    {
+      "Placement": 45,
+      "EmaNumber": "11000087",
+      "Result": -67900
+    },
+    {
+      "Placement": 46,
+      "EmaNumber": "04990103",
+      "Result": -73700
+    },
+    {
+      "Placement": 47,
+      "EmaNumber": "02010073",
+      "Result": -79700
+    },
+    {
+      "Placement": 48,
+      "EmaNumber": "04040024",
+      "Result": -84900
+    },
+    {
+      "Placement": 49,
+      "EmaNumber": "04630038",
+      "Result": -87700
+    },
+    {
+      "Placement": 50,
+      "EmaNumber": "05000086",
+      "Result": -94700
+    },
+    {
+      "Placement": 51,
+      "EmaNumber": "05100166",
+      "Result": -102200
+    },
+    {
+      "Placement": 52,
+      "EmaNumber": "02000001",
+      "Result": -107100
+    },
+    {
+      "Placement": 53,
+      "EmaNumber": "08010737",
+      "Result": -115900
+    },
+    {
+      "Placement": 54,
+      "EmaNumber": "02000042",
+      "Result": -127000
+    },
+    {
+      "Placement": 55,
+      "EmaNumber": "02010058",
+      "Result": -129400
+    },
+    {
+      "Placement": 56,
+      "EmaNumber": "02010069",
+      "Result": -136400
+    },
+    {
+      "Placement": 57,
+      "EmaNumber": "02000051",
+      "Result": -153500
+    },
+    {
+      "Placement": 58,
+      "EmaNumber": "04040105",
+      "Result": -183500
+    },
+    {
+      "Placement": 59,
+      "Player": {
+        "FirstName": "Player",
+        "LastName": "Substitut",
+        "RepresentingNationality": "vide"
+      },
+      "Result": -270000
+    },
+    {
+      "Placement": 60,
+      "Player": {
+        "FirstName": "Player 2",
+        "LastName": "Substitut",
+        "RepresentingNationality": "vide"
+      },
+      "Result": -270000
+    }
+  ]
+}

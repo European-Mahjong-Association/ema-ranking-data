@@ -1,0 +1,182 @@
+{
+  "Name": "Graz Riichi Open 2026",
+  "Country": "at",
+  "Ruleset": "RCR",
+  "Url": null,
+  "Place": "Graz",
+  "Date": "2026-11-28",
+  "ToDate": "2026-11-29",
+  "DateDescription": null,
+  "Observer": [
+    {
+      "FirstName": "Maksym",
+      "LastName": "Ivanov"
+    }
+  ],
+  "NrDays": 2,
+  "NrPlayers": 32,
+  "NrCountries": 8,
+  "MersWeight": 2.5,
+  "Results": [
+    {
+      "Placement": 1,
+      "EmaNumber": "01000149",
+      "Result": 132300
+    },
+    {
+      "Placement": 2,
+      "EmaNumber": "01000167",
+      "Result": 95500
+    },
+    {
+      "Placement": 3,
+      "EmaNumber": "05000050",
+      "Result": 92600
+    },
+    {
+      "Placement": 4,
+      "EmaNumber": "01000013",
+      "Result": 86700
+    },
+    {
+      "Placement": 5,
+      "EmaNumber": "28260001",
+      "Result": 73200
+    },
+    {
+      "Placement": 6,
+      "EmaNumber": "02000043",
+      "Result": 61200
+    },
+    {
+      "Placement": 7,
+      "EmaNumber": "01000053",
+      "Result": 57800
+    },
+    {
+      "Placement": 8,
+      "EmaNumber": "05000104",
+      "Result": 33700
+    },
+    {
+      "Placement": 9,
+      "EmaNumber": "01000066",
+      "Result": 33400
+    },
+    {
+      "Placement": 10,
+      "EmaNumber": "01000125",
+      "Result": 26000
+    },
+    {
+      "Placement": 11,
+      "EmaNumber": "05100168",
+      "Result": 15200
+    },
+    {
+      "Placement": 12,
+      "EmaNumber": "26000025",
+      "Result": 13500
+    },
+    {
+      "Placement": 13,
+      "EmaNumber": "01000162",
+      "Result": 9600
+    },
+    {
+      "Placement": 14,
+      "EmaNumber": "01000148",
+      "Result": 1600
+    },
+    {
+      "Placement": 15,
+      "EmaNumber": "09990047",
+      "Result": 1100
+    },
+    {
+      "Placement": 16,
+      "EmaNumber": "01000160",
+      "Result": -1800
+    },
+    {
+      "Placement": 17,
+      "EmaNumber": "05000105",
+      "Result": -13500
+    },
+    {
+      "Placement": 18,
+      "EmaNumber": "01000129",
+      "Result": -15900
+    },
+    {
+      "Placement": 19,
+      "EmaNumber": "26000016",
+      "Result": -17000
+    },
+    {
+      "Placement": 20,
+      "EmaNumber": "01000163",
+      "Result": -18600
+    },
+    {
+      "Placement": 21,
+      "EmaNumber": "17990004",
+      "Result": -22100
+    },
+    {
+      "Placement": 22,
+      "EmaNumber": "28260005",
+      "Result": -27800
+    },
+    {
+      "Placement": 23,
+      "EmaNumber": "01000151",
+      "Result": -27900
+    },
+    {
+      "Placement": 24,
+      "EmaNumber": "28260003",
+      "Result": -29400
+    },
+    {
+      "Placement": 25,
+      "EmaNumber": "01000146",
+      "Result": -32000
+    },
+    {
+      "Placement": 26,
+      "EmaNumber": "21000015",
+      "Result": -51000
+    },
+    {
+      "Placement": 27,
+      "EmaNumber": "28260002",
+      "Result": -58500
+    },
+    {
+      "Placement": 28,
+      "EmaNumber": "17990007",
+      "Result": -67700
+    },
+    {
+      "Placement": 29,
+      "EmaNumber": "21000055",
+      "Result": -67900
+    },
+    {
+      "Placement": 30,
+      "EmaNumber": "21000068",
+      "Result": -82700
+    },
+    {
+      "Placement": 31,
+      "EmaNumber": "28260004",
+      "Result": -85500
+    },
+    {
+      "Placement": 32,
+      "EmaNumber": "05000106",
+      "Result": -134100
+    }
+  ]
+}

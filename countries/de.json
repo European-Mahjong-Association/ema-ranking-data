@@ -478,6 +478,38 @@
       "LastName": "Harperath"
     },
     {
+      "EmaNumber": "05000099",
+      "FirstName": "Qiao",
+      "LastName": "Wang",
+      "Events": [
+        {
+          "Type": "RefereeRCR",
+          "Date": "2026-01-01",
+          "note": "Toulouse, France, 11/12/2026"
+        }
+      ]
+    },
+    {
+      "EmaNumber": "05000103",
+      "FirstName": "Ute",
+      "LastName": "Bruns"
+    },
+    {
+      "EmaNumber": "05000104",
+      "FirstName": "Xuanang",
+      "LastName": "Luo"
+    },
+    {
+      "EmaNumber": "05000105",
+      "FirstName": "Desin-Alex",
+      "LastName": "Chen"
+    },
+    {
+      "EmaNumber": "05000106",
+      "FirstName": "Philipp",
+      "LastName": "Heckel"
+    },
+    {
       "EmaNumber": "05100016",
       "FirstName": "Monika",
       "LastName": "Jenjahn"

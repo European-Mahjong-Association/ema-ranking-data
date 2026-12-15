@@ -1,0 +1,166 @@
+{
+  "Name": "9th open Italian riichi championship 2026",
+  "Country": "it",
+  "Ruleset": "RCR",
+  "Url": null,
+  "Place": "Bologna",
+  "Date": "2026-10-17",
+  "ToDate": "2026-10-18",
+  "DateDescription": null,
+  "Observer": [
+    {
+      "FirstName": "Mateusz",
+      "LastName": "Wozniak"
+    }
+  ],
+  "NrDays": 2,
+  "NrPlayers": 28,
+  "NrCountries": 7,
+  "MersWeight": 2.5,
+  "Results": [
+    {
+      "Placement": 1,
+      "EmaNumber": "07000131",
+      "Result": 100000
+    },
+    {
+      "Placement": 2,
+      "EmaNumber": "07000107",
+      "Result": 94900
+    },
+    {
+      "Placement": 3,
+      "EmaNumber": "07000021",
+      "Result": 85600
+    },
+    {
+      "Placement": 4,
+      "EmaNumber": "11000032",
+      "Result": 77300
+    },
+    {
+      "Placement": 5,
+      "EmaNumber": "07000206",
+      "Result": 65300
+    },
+    {
+      "Placement": 6,
+      "EmaNumber": "24000005",
+      "Result": 64300
+    },
+    {
+      "Placement": 7,
+      "EmaNumber": "07000203",
+      "Result": 39700
+    },
+    {
+      "Placement": 8,
+      "Player": {
+        "FirstName": "Yuqi",
+        "LastName": "Peng",
+        "RepresentingNationality": "cl"
+      },
+      "Result": 38000
+    },
+    {
+      "Placement": 9,
+      "EmaNumber": "07000177",
+      "Result": 34200
+    },
+    {
+      "Placement": 10,
+      "EmaNumber": "07000213",
+      "Result": 25400
+    },
+    {
+      "Placement": 11,
+      "EmaNumber": "07000224",
+      "Result": 24300
+    },
+    {
+      "Placement": 12,
+      "EmaNumber": "07000011",
+      "Result": 19000
+    },
+    {
+      "Placement": 13,
+      "EmaNumber": "07000080",
+      "Result": 10400
+    },
+    {
+      "Placement": 14,
+      "EmaNumber": "19000102",
+      "Result": 3200
+    },
+    {
+      "Placement": 15,
+      "EmaNumber": "04160183",
+      "Result": -2800
+    },
+    {
+      "Placement": 16,
+      "EmaNumber": "07000232",
+      "Result": -5600
+    },
+    {
+      "Placement": 17,
+      "EmaNumber": "07000227",
+      "Result": -11200
+    },
+    {
+      "Placement": 18,
+      "EmaNumber": "07000093",
+      "Result": -18400
+    },
+    {
+      "Placement": 19,
+      "EmaNumber": "25000010",
+      "Result": -38400
+    },
+    {
+      "Placement": 20,
+      "EmaNumber": "07000164",
+      "Result": -46800
+    },
+    {
+      "Placement": 21,
+      "EmaNumber": "07000194",
+      "Result": -49300
+    },
+    {
+      "Placement": 22,
+      "EmaNumber": "19000003",
+      "Result": -51500
+    },
+    {
+      "Placement": 23,
+      "EmaNumber": "07000237",
+      "Result": -62000
+    },
+    {
+      "Placement": 24,
+      "EmaNumber": "07000208",
+      "Result": -63700
+    },
+    {
+      "Placement": 25,
+      "EmaNumber": "07000175",
+      "Result": -74400
+    },
+    {
+      "Placement": 26,
+      "EmaNumber": "07000214",
+      "Result": -83300
+    },
+    {
+      "Placement": 27,
+      "EmaNumber": "07000055",
+      "Result": -130900
+    },
+    {
+      "Placement": 28,
+      "EmaNumber": "07000218",
+      "Result": -163300
+    }
+  ]
+}

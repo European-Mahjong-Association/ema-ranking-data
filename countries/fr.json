@@ -400,6 +400,11 @@
       "LastName": "Sahal"
     },
     {
+      "EmaNumber": "04040024",
+      "FirstName": "Guillaume",
+      "LastName": "Le Goic"
+    },
+    {
       "EmaNumber": "04040026",
       "FirstName": "Benoit",
       "LastName": "Messi Fouda"
@@ -1377,7 +1382,14 @@
     {
       "EmaNumber": "04160181",
       "FirstName": "François",
-      "LastName": "Zhao"
+      "LastName": "Zhao",
+      "Events": [
+        {
+          "Type": "RefereeRCR",
+          "Date": "2026-01-01",
+          "note": "Toulouse, France, 11/12/2026"
+        }
+      ]
     },
     {
       "EmaNumber": "04160183",
@@ -2176,7 +2188,14 @@
     {
       "EmaNumber": "04530004",
       "FirstName": "Dario",
-      "LastName": "Moed"
+      "LastName": "Moed",
+      "Events": [
+        {
+          "Type": "RefereeRCR",
+          "Date": "2026-01-01",
+          "note": "Toulouse, France, 11/12/2026"
+        }
+      ]
     },
     {
       "EmaNumber": "04530005",
@@ -2186,7 +2205,14 @@
     {
       "EmaNumber": "04530006",
       "FirstName": "Stelena",
-      "LastName": "Benes"
+      "LastName": "Benes",
+      "Events": [
+        {
+          "Type": "RefereeRCR",
+          "Date": "2026-01-01",
+          "note": "Toulouse, France, 11/12/2026"
+        }
+      ]
     },
     {
       "EmaNumber": "04530007",
@@ -2221,7 +2247,14 @@
     {
       "EmaNumber": "04530015",
       "FirstName": "Sasha",
-      "LastName": "Fourmage"
+      "LastName": "Fourmage",
+      "Events": [
+        {
+          "Type": "RefereeRCR",
+          "Date": "2026-01-01",
+          "note": "Toulouse, France, 11/12/2026"
+        }
+      ]
     },
     {
       "EmaNumber": "04530016",
@@ -2296,12 +2329,26 @@
     {
       "EmaNumber": "04580033",
       "FirstName": "Loup",
-      "LastName": "Francineau"
+      "LastName": "Francineau",
+      "Events": [
+        {
+          "Type": "RefereeRCR",
+          "Date": "2026-01-01",
+          "note": "Toulouse, France, 11/12/2026"
+        }
+      ]
     },
     {
       "EmaNumber": "04580038",
       "FirstName": "Mercure",
-      "LastName": "Bigot"
+      "LastName": "Bigot",
+      "Events": [
+        {
+          "Type": "RefereeRCR",
+          "Date": "2026-01-01",
+          "note": "Toulouse, France, 11/12/2026"
+        }
+      ]
     },
     {
       "EmaNumber": "04590007",
@@ -2339,6 +2386,11 @@
       "LastName": "Boulier"
     },
     {
+      "EmaNumber": "04630038",
+      "FirstName": "Corentin",
+      "LastName": "Nédélec"
+    },
+    {
       "EmaNumber": "04650001",
       "FirstName": "Patrick",
       "LastName": "Vereecke"
@@ -2361,12 +2413,26 @@
     {
       "EmaNumber": "04670001",
       "FirstName": "Lilian",
-      "LastName": "Billod"
+      "LastName": "Billod",
+      "Events": [
+        {
+          "Type": "RefereeRCR",
+          "Date": "2026-01-01",
+          "note": "Toulouse, France, 11/12/2026"
+        }
+      ]
     },
     {
       "EmaNumber": "04670004",
       "FirstName": "Vianney",
-      "LastName": "Heimburger"
+      "LastName": "Heimburger",
+      "Events": [
+        {
+          "Type": "RefereeRCR",
+          "Date": "2026-01-01",
+          "note": "Toulouse, France, 11/12/2026"
+        }
+      ]
     },
     {
       "EmaNumber": "04670010",
@@ -2411,17 +2477,38 @@
     {
       "EmaNumber": "04690008",
       "FirstName": "Anthony",
-      "LastName": "Barbier"
+      "LastName": "Barbier",
+      "Events": [
+        {
+          "Type": "RefereeRCR",
+          "Date": "2026-01-01",
+          "note": "Toulouse, France, 11/12/2026"
+        }
+      ]
     },
     {
       "EmaNumber": "04690009",
       "FirstName": "Selim",
-      "LastName": "Tlatli"
+      "LastName": "Tlatli",
+      "Events": [
+        {
+          "Type": "RefereeRCR",
+          "Date": "2026-01-01",
+          "note": "Toulouse, France, 11/12/2026"
+        }
+      ]
     },
     {
       "EmaNumber": "04690010",
       "FirstName": "Matthias",
-      "LastName": "Moyon"
+      "LastName": "Moyon",
+      "Events": [
+        {
+          "Type": "RefereeRCR",
+          "Date": "2026-01-01",
+          "note": "Toulouse, France, 11/12/2026"
+        }
+      ]
     },
     {
       "EmaNumber": "04720002",
@@ -2515,7 +2602,14 @@
     {
       "EmaNumber": "04990118",
       "FirstName": "Fabien",
-      "LastName": "Francois"
+      "LastName": "Francois",
+      "Events": [
+        {
+          "Type": "RefereeRCR",
+          "Date": "2026-01-01",
+          "note": "Toulouse, France, 11/12/2026"
+        }
+      ]
     },
     {
       "EmaNumber": "04990120",

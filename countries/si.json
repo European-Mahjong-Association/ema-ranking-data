@@ -1,0 +1,32 @@
+{
+  "CountryCode": "si",
+  "Country": "Slovenia",
+  "Website": "http://www.riichi.si",
+  "Players": [
+    {
+      "EmaNumber": "28260001",
+      "FirstName": "Jernej",
+      "LastName": "Pangerc"
+    },
+    {
+      "EmaNumber": "28260002",
+      "FirstName": "Žiga",
+      "LastName": "Zibelnik"
+    },
+    {
+      "EmaNumber": "28260003",
+      "FirstName": "David",
+      "LastName": "Lenarčič"
+    },
+    {
+      "EmaNumber": "28260004",
+      "FirstName": "Matija",
+      "LastName": "Klinc"
+    },
+    {
+      "EmaNumber": "28260005",
+      "FirstName": "Nikola",
+      "LastName": "Brkovic"
+    }
+  ]
+}

@@ -100,6 +100,11 @@
       "LastName": "Majer"
     },
     {
+      "EmaNumber": "19000059",
+      "FirstName": "Roger",
+      "LastName": "Waszkiewicz"
+    },
+    {
       "EmaNumber": "19000062",
       "FirstName": "Joanna",
       "LastName": "Patalon"
@@ -347,6 +352,11 @@
           "note": "Gdansk"
         }
       ]
+    },
+    {
+      "EmaNumber": "19000150",
+      "FirstName": "Maxim",
+      "LastName": "Shaparau"
     },
     {
       "EmaNumber": "19000152",
@@ -1006,6 +1016,86 @@
       "EmaNumber": "19000284",
       "FirstName": "Krzysztof",
       "LastName": "Kleszcz"
+    },
+    {
+      "EmaNumber": "19000287",
+      "FirstName": "Michał",
+      "LastName": "Pawłowski"
+    },
+    {
+      "EmaNumber": "19000288",
+      "FirstName": "Daniel",
+      "LastName": "Trzeciak"
+    },
+    {
+      "EmaNumber": "19000289",
+      "FirstName": "Martyna",
+      "LastName": "Romaniak"
+    },
+    {
+      "EmaNumber": "19000290",
+      "FirstName": "Bartłomiej",
+      "LastName": "Bożek"
+    },
+    {
+      "EmaNumber": "19000291",
+      "FirstName": "Mateusz",
+      "LastName": "Padarz"
+    },
+    {
+      "EmaNumber": "19000292",
+      "FirstName": "Maciej",
+      "LastName": "Zgierski"
+    },
+    {
+      "EmaNumber": "19000293",
+      "FirstName": "Tymoteusz",
+      "LastName": "Dziejma"
+    },
+    {
+      "EmaNumber": "19000294",
+      "FirstName": "Alicja",
+      "LastName": "Mól"
+    },
+    {
+      "EmaNumber": "19000295",
+      "FirstName": "Jedrzej",
+      "LastName": "Kocój"
+    },
+    {
+      "EmaNumber": "19000296",
+      "FirstName": "Oskar",
+      "LastName": "Obłakowski"
+    },
+    {
+      "EmaNumber": "19000297",
+      "FirstName": "Natalia",
+      "LastName": "Panek"
+    },
+    {
+      "EmaNumber": "19000298",
+      "FirstName": "Patryk",
+      "LastName": "Chmielewski"
+    },
+    {
+      "EmaNumber": "19000299",
+      "FirstName": "Julia",
+      "LastName": "Michniewicz"
+    },
+    {
+      "EmaNumber": "19000300",
+      "FirstName": "Krzysztof",
+      "LastName": "Jopa"
+    },
+    {
+      "EmaNumber": "19000301",
+      "FirstName": "Przemek",
+      "LastName": "Chmielewski"
+    },
+    {
+      "EmaNumber": "19000302",
+      "FirstName": "Marta",
+      "LastName": "Kania"
     }
   ]
 }

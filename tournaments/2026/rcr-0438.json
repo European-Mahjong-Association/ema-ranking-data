@@ -1,0 +1,460 @@
+{
+  "Name": "Valencia Hatsuyume 2026",
+  "Country": "es",
+  "Ruleset": "RCR",
+  "Url": null,
+  "Place": "Valencia",
+  "Date": "2026-11-21",
+  "ToDate": "2026-11-22",
+  "DateDescription": null,
+  "NrDays": 2,
+  "NrPlayers": 88,
+  "NrCountries": 12,
+  "MersWeight": 4.0,
+  "Results": [
+    {
+      "Placement": 1,
+      "EmaNumber": "05000062",
+      "Result": 193200
+    },
+    {
+      "Placement": 2,
+      "EmaNumber": "04040105",
+      "Result": 164900
+    },
+    {
+      "Placement": 3,
+      "EmaNumber": "03000277",
+      "Result": 155800
+    },
+    {
+      "Placement": 4,
+      "EmaNumber": "16000065",
+      "Result": 145000
+    },
+    {
+      "Placement": 5,
+      "EmaNumber": "04160092",
+      "Result": 144700
+    },
+    {
+      "Placement": 6,
+      "EmaNumber": "09990176",
+      "Result": 122600
+    },
+    {
+      "Placement": 7,
+      "EmaNumber": "21000068",
+      "Result": 121300
+    },
+    {
+      "Placement": 8,
+      "EmaNumber": "19000102",
+      "Result": 118900
+    },
+    {
+      "Placement": 9,
+      "EmaNumber": "19000003",
+      "Result": 117500
+    },
+    {
+      "Placement": 10,
+      "EmaNumber": "10990103",
+      "Result": 116000
+    },
+    {
+      "Placement": 11,
+      "EmaNumber": "04690010",
+      "Result": 111600
+    },
+    {
+      "Placement": 12,
+      "EmaNumber": "10990100",
+      "Result": 105500
+    },
+    {
+      "Placement": 13,
+      "EmaNumber": "10990110",
+      "Result": 95200
+    },
+    {
+      "Placement": 14,
+      "EmaNumber": "05000043",
+      "Result": 93100
+    },
+    {
+      "Placement": 15,
+      "EmaNumber": "10990104",
+      "Result": 89300
+    },
+    {
+      "Placement": 16,
+      "EmaNumber": "10990150",
+      "Result": 84300
+    },
+    {
+      "Placement": 17,
+      "EmaNumber": "05000029",
+      "Result": 76700
+    },
+    {
+      "Placement": 18,
+      "EmaNumber": "10990123",
+      "Result": 74700
+    },
+    {
+      "Placement": 19,
+      "EmaNumber": "04690009",
+      "Result": 73300
+    },
+    {
+      "Placement": 20,
+      "EmaNumber": "09990190",
+      "Result": 68300
+    },
+    {
+      "Placement": 21,
+      "EmaNumber": "10990162",
+      "Result": 65200
+    },
+    {
+      "Placement": 22,
+      "EmaNumber": "10990151",
+      "Result": 64200
+    },
+    {
+      "Placement": 23,
+      "EmaNumber": "10990117",
+      "Result": 62300
+    },
+    {
+      "Placement": 24,
+      "EmaNumber": "11000128",
+      "Result": 59600
+    },
+    {
+      "Placement": 25,
+      "EmaNumber": "21000055",
+      "Result": 58700
+    },
+    {
+      "Placement": 26,
+      "EmaNumber": "10990094",
+      "Result": 46700
+    },
+    {
+      "Placement": 27,
+      "EmaNumber": "04320030",
+      "Result": 39700
+    },
+    {
+      "Placement": 28,
+      "EmaNumber": "10990145",
+      "Result": 38700
+    },
+    {
+      "Placement": 29,
+      "EmaNumber": "04690008",
+      "Result": 37100
+    },
+    {
+      "Placement": 30,
+      "EmaNumber": "02010085",
+      "Result": 33300
+    },
+    {
+      "Placement": 31,
+      "EmaNumber": "04030087",
+      "Result": 29800
+    },
+    {
+      "Placement": 32,
+      "EmaNumber": "10990140",
+      "Result": 27300
+    },
+    {
+      "Placement": 33,
+      "EmaNumber": "11000089",
+      "Result": 26900
+    },
+    {
+      "Placement": 34,
+      "EmaNumber": "10990076",
+      "Result": 26000
+    },
+    {
+      "Placement": 35,
+      "EmaNumber": "05000060",
+      "Result": 20600
+    },
+    {
+      "Placement": 36,
+      "EmaNumber": "10990158",
+      "Result": 18200
+    },
+    {
+      "Placement": 37,
+      "EmaNumber": "10990043",
+      "Result": 13800
+    },
+    {
+      "Placement": 38,
+      "EmaNumber": "10990131",
+      "Result": 11100
+    },
+    {
+      "Placement": 39,
+      "EmaNumber": "10990154",
+      "Result": 9100
+    },
+    {
+      "Placement": 40,
+      "EmaNumber": "10990149",
+      "Result": 5800
+    },
+    {
+      "Placement": 41,
+      "EmaNumber": "09990134",
+      "Result": 700
+    },
+    {
+      "Placement": 42,
+      "EmaNumber": "04320005",
+      "Result": -800
+    },
+    {
+      "Placement": 43,
+      "Player": {
+        "FirstName": "David",
+        "LastName": "Lu",
+        "RepresentingNationality": "us"
+      },
+      "Result": -3300
+    },
+    {
+      "Placement": 44,
+      "EmaNumber": "04040214",
+      "Result": -7400
+    },
+    {
+      "Placement": 45,
+      "EmaNumber": "10990027",
+      "Result": -14000
+    },
+    {
+      "Placement": 46,
+      "EmaNumber": "21000015",
+      "Result": -16200
+    },
+    {
+      "Placement": 47,
+      "EmaNumber": "10990156",
+      "Result": -16600
+    },
+    {
+      "Placement": 48,
+      "EmaNumber": "03000140",
+      "Result": -18600
+    },
+    {
+      "Placement": 49,
+      "EmaNumber": "04990106",
+      "Result": -21800
+    },
+    {
+      "Placement": 50,
+      "EmaNumber": "10990101",
+      "Result": -22400
+    },
+    {
+      "Placement": 51,
+      "EmaNumber": "04160183",
+      "Result": -22600
+    },
+    {
+      "Placement": 52,
+      "EmaNumber": "04530002",
+      "Result": -27100
+    },
+    {
+      "Placement": 53,
+      "EmaNumber": "04090098",
+      "Result": -35100
+    },
+    {
+      "Placement": 54,
+      "EmaNumber": "10990086",
+      "Result": -35200
+    },
+    {
+      "Placement": 55,
+      "EmaNumber": "10990159",
+      "Result": -35700
+    },
+    {
+      "Placement": 56,
+      "EmaNumber": "10990160",
+      "Result": -43300
+    },
+    {
+      "Placement": 57,
+      "EmaNumber": "10990153",
+      "Result": -46100
+    },
+    {
+      "Placement": 58,
+      "EmaNumber": "10990074",
+      "Result": -47400
+    },
+    {
+      "Placement": 59,
+      "EmaNumber": "11000020",
+      "Result": -49500
+    },
+    {
+      "Placement": 60,
+      "EmaNumber": "10990127",
+      "Result": -52100
+    },
+    {
+      "Placement": 61,
+      "EmaNumber": "19000275",
+      "Result": -52900
+    },
+    {
+      "Placement": 62,
+      "EmaNumber": "10990122",
+      "Result": -53000
+    },
+    {
+      "Placement": 63,
+      "EmaNumber": "04240014",
+      "Result": -53200
+    },
+    {
+      "Placement": 64,
+      "EmaNumber": "10990092",
+      "Result": -56100
+    },
+    {
+      "Placement": 65,
+      "EmaNumber": "10990091",
+      "Result": -58800
+    },
+    {
+      "Placement": 66,
+      "EmaNumber": "10990099",
+      "Result": -72100
+    },
+    {
+      "Placement": 67,
+      "EmaNumber": "09990146",
+      "Result": -74000
+    },
+    {
+      "Placement": 68,
+      "EmaNumber": "19000280",
+      "Result": -78100
+    },
+    {
+      "Placement": 69,
+      "EmaNumber": "10990082",
+      "Result": -83200
+    },
+    {
+      "Placement": 70,
+      "EmaNumber": "10990116",
+      "Result": -87200
+    },
+    {
+      "Placement": 71,
+      "EmaNumber": "16000072",
+      "Result": -87800
+    },
+    {
+      "Placement": 72,
+      "EmaNumber": "04210032",
+      "Result": -88900
+    },
+    {
+      "Placement": 73,
+      "EmaNumber": "10990164",
+      "Result": -91000
+    },
+    {
+      "Placement": 74,
+      "EmaNumber": "11000139",
+      "Result": -92200
+    },
+    {
+      "Placement": 75,
+      "EmaNumber": "10990102",
+      "Result": -101500
+    },
+    {
+      "Placement": 76,
+      "EmaNumber": "04320006",
+      "Result": -107500
+    },
+    {
+      "Placement": 77,
+      "EmaNumber": "10990026",
+      "Result": -110200
+    },
+    {
+      "Placement": 78,
+      "EmaNumber": "10990143",
+      "Result": -112500
+    },
+    {
+      "Placement": 79,
+      "EmaNumber": "27000004",
+      "Result": -119100
+    },
+    {
+      "Placement": 80,
+      "EmaNumber": "11000013",
+      "Result": -133000
+    },
+    {
+      "Placement": 81,
+      "EmaNumber": "10990085",
+      "Result": -136500
+    },
+    {
+      "Placement": 82,
+      "EmaNumber": "10990144",
+      "Result": -137600
+    },
+    {
+      "Placement": 83,
+      "EmaNumber": "10990163",
+      "Result": -140100
+    },
+    {
+      "Placement": 84,
+      "EmaNumber": "10990152",
+      "Result": -144500
+    },
+    {
+      "Placement": 85,
+      "EmaNumber": "10990167",
+      "Result": -181600
+    },
+    {
+      "Placement": 86,
+      "EmaNumber": "10990118",
+      "Result": -193200
+    },
+    {
+      "Placement": 87,
+      "EmaNumber": "10990165",
+      "Result": -194800
+    },
+    {
+      "Placement": 88,
+      "EmaNumber": "10990161",
+      "Result": -240400
+    }
+  ]
+}

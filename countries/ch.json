@@ -81,7 +81,14 @@
     {
       "EmaNumber": "16000029",
       "FirstName": "Devi G.",
-      "LastName": "Steck"
+      "LastName": "Steck",
+      "Events": [
+        {
+          "Type": "RefereeRCR",
+          "Date": "2026-01-01",
+          "note": "Toulouse, France, 11/12/2026"
+        }
+      ]
     },
     {
       "EmaNumber": "16000030",
@@ -276,6 +283,11 @@
       "EmaNumber": "16000071",
       "FirstName": "Kevin",
       "LastName": "Häusler"
+    },
+    {
+      "EmaNumber": "16000072",
+      "FirstName": "Jinwei",
+      "LastName": "Zhang"
     }
   ]
 }
