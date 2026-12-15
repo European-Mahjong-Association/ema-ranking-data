@@ -1,107 +1,98 @@
-## Ema ranking data
+# EMA ranking data
 
-### State
-* Imported data from Andrews dump
-* Imported new data from Idekerg, including refereeEvents
-    date of refereeevents needs to be fixed
-    some few id seems to not be good
+Daily export of ranking data of the European Mahjong Association.
 
-## file structure
-    countries/<member>
-        contains a guest file and a unk.
-        the unknown should all be transfered to respective country.
+## Files
 
-    tournament/year/<ruleset-id>
-        my initial thought what we should have the actual results in 
-        a separate folder. idk
+```
+countries/<code>.json                     member country, ISO-2 lowercase (United Kingdom: gb)
+countries/guest.json                      guest players (EMA numbers 24…)
+tournaments/<year>/<rules>-<number>.json  MERS tournament with results; rules mcr or rcr,
+                                          number = EMA tournament number (0441, 1000001)
+```
 
-## Country file structure
-    Member {
-        CountryCode: String,
-        Country: String, // descriptive Name
-        Organisation: Option<String>, // descriptive Name of main org.
-        Website: Option<String>
-        Links: Vec<String>
-        Players: Vec<Player>
+Absent field = not set. Dates are `yyyy-mm-dd`.
+
+## Country
+
+```jsonc
+{
+  "CountryCode": "xx",
+  "Country": "Country Name",
+  "Organisation": "National Mahjong Federation",        // optional
+  "Website": "https://example.org/",                    // optional
+  "Links": ["https://example.org/club"],                // optional
+  "Events": [Event],                                    // optional
+  "Players": [
+    {
+      "EmaNumber": "00000001",
+      "FirstName": "Jane",
+      "LastName": "Doe",
+      "SortingName": "Doe, Jane",                       // optional
+      "NativeName": "…",                                // optional
+      "Club": "Example Club",                           // optional
+      "Events": [Event]                                 // optional
     }
+  ]
+}
+```
 
-    Player {
-        EmaNumber: String // player id
-        FirstName: String // The name fields should have Proper case and be "Latin script"
-        LastName: String  // We can always make it upper etc on demand
-        SortingName: Option<String> // Sorting override, default "<LastName>, <FirstName>"
-        NativeName: Option<String> // For non Latin names, if desired
-        Club: Option<String>
-        Events: Vec<PlayerEvents>
-    }
+### Event
 
-    PlayerEvents {
-        Type: Enum // String se below
-        Date: Date // format 'yyyy-mm-dd'
-        ToDate: Option<Date> // end date of timelimited events
-        EmaNumber: Option<String> // ema number related
-        Reference: Option<String> // reference document if needed
-    }
+```jsonc
+{
+  "Type": "RefereeMCR",       // RefereeMCR, RefereeRCR; referee certifications come first
+  "Date": "2020-01-01",       // yyyy-01-01 when only the year is known
+  "ToDate": "2030-01-01",     // optional
+  "EmaNumber": "00000002",    // optional
+  "Reference": "…",           // optional
+  "note": "City, Country"     // optional: seminar or other free text
+}
+```
 
-### PlayerEvents
-#### RefereeRCR/RefereeMCR
-    Became a referee
-    Optionally a ToDate if we want to restrict the qualification over time
-    currently the data has bad date and the event in an additional Note field
+## Tournament
 
-#### Banned/Suspended
-    Player is banned or suspended
-    Optional ToDate -- prefered
-    Reference is probably desired?
+```jsonc
+{
+  "Name": "Example Open 2026",
+  "Country": "xx",
+  "Ruleset": "RCR",                    // MCR or RCR
+  "Url": null,                         // string or null
+  "Place": "City",
+  "Date": "2026-01-10",
+  "ToDate": "2026-01-11",              // same as Date for one-day tournaments
+  "DateDescription": null,             // string or null
+  "Referee": [Person],                 // optional
+  "Observer": [Person],                // optional
+  "NrDays": 2,
+  "NrPlayers": 60,
+  "NrCountries": 7,
+  "MersWeight": 3.0,
+  "Results": [Result]
+}
+```
 
-    The thoughtpattern is that
-    Suspended: They are ranked and generate quota for the country, but they are 
-        not listed with a rank on the country ranking page (or optionally just marked to be excluded)
-    Banned: They cannot be listed in the active ranking
+### Result
 
-#### TransferedTo/TransferedFrom
-    EmaNumber: <requireid>
-    Player has transfered from an old emaid to a new,
-    both emaid should still exist in the system on their representive countries.
-    a player with a TransferedTo is thereby not part of the current member
+```jsonc
+// RCR: Result is the final score
+{ "Placement": 1, "EmaNumber": "00000001", "Result": 120000 }
 
-## Tournament file structure
-    Tournament {
-        Name: String
-        Country: String     // country code
-        Ruleset: String // MCR or RCR -- we want others for nonema events?
-        Url: Option<String>
-        Place: Option<String>
-        Date: Date,
-        ToDate: Option<Date> // For multiday tournaments
-        DateDescription: Option<String> // unsure if this is a field we want to keep
-        Referee: Vec<PlayerEntity>
-        Observer: Vec<PlayerEntity>
-        NrDays: Option<Number>
-        NrPlayers: Option<Number>
-        NrCountries: Option<Number>
-        MersWeight: Option<Number>
-        Results: Vec<ResultEntry>
-        }
+// MCR: table points (halves possible) and contest points
+{ "Placement": 1, "EmaNumber": "00000001", "Result": { "TablePoints": 24.0, "ContestPoints": 1200 } }
 
-    ResultEntry {
-        Placement: Number
-        EmaNumber: Option<String>       // Either emanumber or Player field
-        Player: Option<PlayerEntity>
-        Substitute: Option<bool> // basically, true or not existing
-        Result: RCRResult/MCRResult enum
-        }
+// player without EMA number: Player instead of EmaNumber
+{ "Placement": 9,
+  "Player": { "FirstName": "John", "LastName": "Doe", "RepresentingNationality": "xx" },
+  "Result": { "TablePoints": 15.0, "ContestPoints": 600 } }
+```
 
-    RCRResult: just number
+`"Substitute": true` marks a substitute (absent otherwise). A shared placement repeats the same
+`Placement` (1, 2, 2, 4).
 
-    MCRResult {
-        TablePoints: number
-        ContestPoints: Number
-        }
+### Person
 
-    PlayerEntity {
-        Ema: Option<String>         // either ema number or the rest of the fields
-        FirstName: Option<String>
-        LastName: Option<String>
-        RepresentingNationality: Option<String>
-        }
+```jsonc
+{ "Ema": "00000001" }                         // referee with EMA number
+{ "FirstName": "Jane", "LastName": "Doe" }    // otherwise
+```
